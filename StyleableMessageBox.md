@@ -1,5 +1,7 @@
 Represents a message window that can be styled.
 
+![StyleableMessageBox](https://github.com/lumiria/ViewService.Wpf/blob/images/StyleableMessageBox.png)
+
 ## Properties
 | Property | Description |
 | ------------- | ------------- |
