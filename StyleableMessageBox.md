@@ -16,4 +16,4 @@ Represents a message window that can be styled.
 | TextStyle | Gets or sets the style used for the text. |
 | ButtonTemplate | Gets or sets the control template used for the buttons. |
 | ButtonStyle | Gets or sets the style used for the buttons. |
-| CaptionPaneTemplate | Gets or sets the style used for the caption pane. |
+| CaptionPaneTemplate | Gets or sets the data template used for the caption pane. |
