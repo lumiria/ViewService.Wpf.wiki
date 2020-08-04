@@ -1,2 +1,11 @@
+# Services
+- WindowService
+- WindowTypeService
+- MessageBoxService
+- StyleableMessageBoxService
+- OpenFileDialogService
+- SaveFileDialogService
+- FolderBrowserDialogService
+
 # Controls
-- StyleableMessageBox (coming soon)
+- [StyleableMessageBox](https://github.com/lumiria/ViewService.Wpf/wiki/StyleableMessageBox)
