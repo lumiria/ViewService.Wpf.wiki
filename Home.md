@@ -13,3 +13,6 @@
 # Utilities
 ## Markup Extensions
 - RelativeAncestorBindingExtension
+
+## Attached Behaviors
+- CanvasExtender
