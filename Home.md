@@ -14,5 +14,11 @@
 ## Markup Extensions
 - RelativeAncestorBindingExtension
 
+## Converters
+- BooleanToVisibilityConverter
+- InverseBooleanConverter
+- EnumToBooleanConverter
+- EnumToVisibilityConverter
+
 ## Attached Behaviors
 - CanvasExtender
