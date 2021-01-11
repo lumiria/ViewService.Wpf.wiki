@@ -15,7 +15,7 @@
 - RelativeAncestorBindingExtension
 
 ## Converters
-- BooleanToVisibilityConverter
+- [BooleanToVisibilityConverter](https://github.com/lumiria/ViewService.Wpf/wiki/BooleanToVisibilityConverter)
 - InverseBooleanConverter
 - EnumToBooleanConverter
 - EnumToVisibilityConverter
