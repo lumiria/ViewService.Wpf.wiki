@@ -11,6 +11,7 @@ The difference from [BooleanToVisibilityConverter](https://docs.microsoft.com/en
 | WhenFalse | Get or sets the Visibility value when the Boolean value is false. The default is Visibility.Collapsed.|
 
 ## Exsample of use
+`XAML`
 ```xml
   <Window.Resources>
     <ResourceDictionary>
