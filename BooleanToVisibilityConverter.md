@@ -7,17 +7,19 @@ The difference from [BooleanToVisibilityConverter](https://docs.microsoft.com/en
 ## Properties
 | Property | Description |
 | ------------- | ------------- |
-| WpenTrue | Gets or sets the Visibility value when the Boolean value is true. The default is Visibility.Visible.|
+| WhenTrue | Gets or sets the Visibility value when the Boolean value is true. The default is Visibility.Visible.|
 | WhenFalse | Get or sets the Visibility value when the Boolean value is false. The default is Visibility.Collapsed.|
+
 
 ## Exsample of use
 `XAML`
 ```xml
   <Window.Resources>
     <ResourceDictionary>
-       <utility:BooleanToVisibilityConverter x:Key="TrueToVisibleConverter" />
+       <utility:BooleanToVisibilityConverter x:Key="TrueToVisibleConverter" WhenFalse="Hidden" />
     </ResourceDictionary>
   </Window.Resources>
+
   <Grid>
     .....
     <Button Visivility="{Binding IsVisible, Converter={StaticResource TrueToVisibleConverter}">Run</Button>
