@@ -16,7 +16,7 @@
 
 ## Converters
 - [BooleanToVisibilityConverter](https://github.com/lumiria/ViewService.Wpf/wiki/BooleanToVisibilityConverter)
-- InverseBooleanConverter
+- [InverseBooleanConverter](https://github.com/lumiria/ViewService.Wpf/wiki/InverseBooleanConverter)
 - EnumToBooleanConverter
 - EnumToVisibilityConverter
 
