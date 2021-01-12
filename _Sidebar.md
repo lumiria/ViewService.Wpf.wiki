@@ -3,3 +3,4 @@
   * [[Utilities]]
 
     * [[BooleanToVisibilityConverter]]
+    * [[InverseBooleanConverter]]
