@@ -4,3 +4,5 @@
 
     * [[BooleanToVisibilityConverter]]
     * [[InverseBooleanConverter]]
+    * [[EnumToBooleanConverter]]
+    * [[EnumToVisibilityConverter]]
