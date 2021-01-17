@@ -31,14 +31,4 @@ internal enum NumberEnum
     Two,
     Three
 }
-
-internal sealed class ViewModel : ...
-{
-    ....
-    public NumberEnum EnumValue
-    {
-        get => ...
-        set => ...
-    }
-}
 ```
